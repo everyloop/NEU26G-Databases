@@ -14,6 +14,7 @@ Här hittar du code-along projekt från lektioner, lektionsanteckningar, samt [�
 | [Nov 23][Nov23] | SqlClient. SQL-injection. Transaktioner. ACID.                 |
 | [Nov 25][Nov25] | Data-integritet, constraints, normalisering, ER-diagram.       |
 | [Nov 27][Nov27] | Set-based programming. Subqueries. Views. Stored procedures.   |
+| [Nov 30][Nov30] | Användare, rättigheter, nätverk.                               |
 
 [Nov16]: https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Nov16.md  
 [Nov18]: https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Nov18.md  
@@ -21,3 +22,4 @@ Här hittar du code-along projekt från lektioner, lektionsanteckningar, samt [�
 [Nov23]: https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Nov23.md  
 [Nov25]: https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Nov25.md  
 [Nov27]: https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Nov27.md  
+[Nov30]: https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Nov30.md  
