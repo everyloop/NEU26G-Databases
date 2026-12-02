@@ -6,15 +6,16 @@ Här hittar du code-along projekt från lektioner, lektionsanteckningar, samt [�
 
 **Anteckningar:**
 
-| Datum           | Översikt                                                       |
-|-----------------|----------------------------------------------------------------|
-| [Nov 16][Nov16] | SQL Server & Management Studio, SQL intro, CRUD                |
-| [Nov 18][Nov18] | Aggregering, Gruppering, Datatyper, Variabler.                 |
-| [Nov 20][Nov20] | Joins.                                                         |
-| [Nov 23][Nov23] | SqlClient. SQL-injection. Transaktioner. ACID.                 |
-| [Nov 25][Nov25] | Data-integritet, constraints, normalisering, ER-diagram.       |
-| [Nov 27][Nov27] | Set-based programming. Subqueries. Views. Stored procedures.   |
-| [Nov 30][Nov30] | Användare, rättigheter, nätverk.                               |
+| Datum           | Översikt                                                        |
+|-----------------|-----------------------------------------------------------------|
+| [Nov 16][Nov16] | SQL Server & Management Studio, SQL intro, CRUD                 |
+| [Nov 18][Nov18] | Aggregering, Gruppering, Datatyper, Variabler.                  |
+| [Nov 20][Nov20] | Joins.                                                          |
+| [Nov 23][Nov23] | SqlClient. SQL-injection. Transaktioner. ACID.                  |
+| [Nov 25][Nov25] | Data-integritet, constraints, normalisering, ER-diagram.        |
+| [Nov 27][Nov27] | Set-based programming. Subqueries. Views. Stored procedures.    |
+| [Nov 30][Nov30] | Användare, rättigheter, nätverk.                                |
+| [Dec 02][Dec2]  | Backup & Restore. SQL Server Object Explorer (VS). Join-övning. |
 
 [Nov16]: https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Nov16.md  
 [Nov18]: https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Nov18.md  
@@ -23,3 +24,4 @@ Här hittar du code-along projekt från lektioner, lektionsanteckningar, samt [�
 [Nov25]: https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Nov25.md  
 [Nov27]: https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Nov27.md  
 [Nov30]: https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Nov30.md  
+[Dec2]:  https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Dec2.md  
