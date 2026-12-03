@@ -16,6 +16,7 @@ Här hittar du code-along projekt från lektioner, lektionsanteckningar, samt [�
 | [Nov 27][Nov27] | Set-based programming. Subqueries. Views. Stored procedures.    |
 | [Nov 30][Nov30] | Användare, rättigheter, nätverk.                                |
 | [Dec 02][Dec2]  | Backup & Restore. SQL Server Object Explorer (VS). Join-övning. |
+| [Dec 04][Dec4]  | Index.                                                          |
 
 [Nov16]: https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Nov16.md  
 [Nov18]: https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Nov18.md  
@@ -25,3 +26,4 @@ Här hittar du code-along projekt från lektioner, lektionsanteckningar, samt [�
 [Nov27]: https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Nov27.md  
 [Nov30]: https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Nov30.md  
 [Dec2]:  https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Dec2.md  
+[Dec4]:  https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Dec4.md  
