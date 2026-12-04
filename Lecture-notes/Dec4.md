@@ -1,5 +1,9 @@
 # December 4
 
+**Code-alongs:**  
+[021_IndexDemo.sql](https://github.com/everyloop/NEU26G-Databases/blob/main/SQL/021_IndexDemo.sql)  
+[022_B+-tree.sql](https://github.com/everyloop/NEU26G-Databases/blob/main/SQL/022_B%2B-tree.sql)  
+
 ## Lärandemål - Index i SQL Server
 
 Efter lektionen ska du kunna:
