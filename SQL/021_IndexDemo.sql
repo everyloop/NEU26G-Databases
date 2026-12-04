@@ -77,3 +77,39 @@ select a, b from DemoData_pk_indexB where b = 456372;
 select a, b, c from DemoData_pk_indexB where b = 456372;
 
 select a, b, c from DemoData_pk_indexB_includeC where b = 456372;
+
+
+-- Scan vs Seek
+
+select a, b, c from DemoData_pk_indexB where b = 456372;
+
+select a, b, c from DemoData_pk_indexB where b between 1 and 10;
+
+select a, b, c from DemoData_pk_indexB where b between 1 and 1000;
+
+select a, b, c from DemoData_pk_indexB where b between 1 and 10000;
+
+
+-- SARGability
+
+-- Den andra av dessa 3 queries är INTE sargable och använder därför en scan = mycket långsamare
+select * from DemoData_pk where a = 500000;
+select * from DemoData_pk where a + 1 = 500001;
+select * from DemoData_pk where a = 500001 - 1;
+
+-- Rimligare exempel (än vårt demodata) är t.ex
+select .... where year(createAt) = 2009
+select .... where lastname like 'b%'
+
+
+-- RID lookup
+
+-- Lägg till ett index på befintlig tabell
+create nonclustered index IX_Heap_B on DemoData(b);
+
+select c from DemoData where b = 456372;
+
+-- Ta bort ett index från en tabell
+drop index IX_Heap_B on DemoData;
+
+
