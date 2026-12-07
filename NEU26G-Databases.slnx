@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="Code-alongs/L001_SqlClient/L001_SqlClient.csproj" />
   <Project Path="Code-alongs/L002_SQL_Injection_Demo/L002_SQL_Injection_Demo.csproj" Id="da42372f-6538-43bf-b4d5-3e601de0259d" />
+  <Project Path="Code-alongs/L003_EFcore_Intro/L003_EFcore_Intro.csproj" Id="111b235c-a07d-481c-aad3-ab3a22e700a2" />
 </Solution>
