@@ -6,18 +6,19 @@ Här hittar du code-along projekt från lektioner, lektionsanteckningar, samt [�
 
 **Anteckningar:**
 
-| Datum           | Översikt                                                        |
-|-----------------|-----------------------------------------------------------------|
-| [Nov 16][Nov16] | SQL Server & Management Studio, SQL intro, CRUD                 |
-| [Nov 18][Nov18] | Aggregering, Gruppering, Datatyper, Variabler.                  |
-| [Nov 20][Nov20] | Joins.                                                          |
-| [Nov 23][Nov23] | SqlClient. SQL-injection. Transaktioner. ACID.                  |
-| [Nov 25][Nov25] | Data-integritet, constraints, normalisering, ER-diagram.        |
-| [Nov 27][Nov27] | Set-based programming. Subqueries. Views. Stored procedures.    |
-| [Nov 30][Nov30] | Användare, rättigheter, nätverk.                                |
-| [Dec 02][Dec2]  | Backup & Restore. SQL Server Object Explorer (VS). Join-övning. |
-| [Dec 04][Dec4]  | Index.                                                          |
-| [Dec 07][Dec7]  | EFCore Intro. Migrations. Scaffolding.                          |
+| Datum           | Översikt                                                         |
+|-----------------|------------------------------------------------------------------|
+| [Nov 16][Nov16] | SQL Server & Management Studio, SQL intro, CRUD                  |
+| [Nov 18][Nov18] | Aggregering, Gruppering, Datatyper, Variabler.                   |
+| [Nov 20][Nov20] | Joins.                                                           |
+| [Nov 23][Nov23] | SqlClient. SQL-injection. Transaktioner. ACID.                   |
+| [Nov 25][Nov25] | Data-integritet, constraints, normalisering, ER-diagram.         |
+| [Nov 27][Nov27] | Set-based programming. Subqueries. Views. Stored procedures.     |
+| [Nov 30][Nov30] | Användare, rättigheter, nätverk.                                 |
+| [Dec 02][Dec2]  | Backup & Restore. SQL Server Object Explorer (VS). Join-övning.  |
+| [Dec 04][Dec4]  | Index.                                                           |
+| [Dec 07][Dec7]  | EFCore Intro. Migrations. Scaffolding.                           |
+| [Dec 09][Dec9]  | Model Configuration. Relationer i EF Core. Loading Related Data. |
 
 [Nov16]: https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Nov16.md  
 [Nov18]: https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Nov18.md  
@@ -29,3 +30,4 @@ Här hittar du code-along projekt från lektioner, lektionsanteckningar, samt [�
 [Dec2]:  https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Dec2.md  
 [Dec4]:  https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Dec4.md  
 [Dec7]:  https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Dec7.md  
+[Dec9]:  https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Dec9.md  
