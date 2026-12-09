@@ -1,8 +1,10 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Diagnostics;
 
 namespace L004_ScaffoldedMusic.Model;
 
+[DebuggerDisplay("{Title} Tracks={Tracks.Count}")]
 public partial class Album
 {
     public int AlbumId { get; set; }
