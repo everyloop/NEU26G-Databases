@@ -15,7 +15,18 @@
 
         <TreeView x:Name="myTreeView">
             <TreeView.Resources>
-                <HierarchicalDataTemplate DataType="{x:Type model:Artist}" >
+                <HierarchicalDataTemplate DataType="{x:Type model:Artist}" ItemsSource="{Binding Albums}" >
+                    <TextBlock>
+                        <Run Text="{Binding Name}" />
+                        <Run Text=" (" />
+                        <Run Text="{Binding Albums.Count}" />
+                        <Run Text=" albums)" />
+                    </TextBlock>
+                </HierarchicalDataTemplate>
+                <HierarchicalDataTemplate DataType="{x:Type model:Album}" ItemsSource="{Binding Tracks}" >
+                    <TextBlock Text="{Binding Title}" />
+                </HierarchicalDataTemplate>
+                <HierarchicalDataTemplate DataType="{x:Type model:Track}" >
                     <TextBlock Text="{Binding Name}" />
                 </HierarchicalDataTemplate>
             </TreeView.Resources>

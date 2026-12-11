@@ -36,7 +36,10 @@ public partial class MainWindow : Window
     {
         using var db = new MusicContext();
 
-        var artists = db.Artists.ToList();
+        var artists = db.Artists
+            .Include(artist => artist.Albums)
+            .ThenInclude(album => album.Tracks)
+            .ToList();
 
         myTreeView.ItemsSource = new ObservableCollection<Artist>(artists);
 
@@ -48,8 +51,8 @@ public partial class MainWindow : Window
         using var db = new MusicContext();
 
         var tracks = db.Tracks
-            .Include(t => t.Album)
             .Take(10)
+            .Include(t => t.Album)
             .ToList();
 
         myDataGrid.ItemsSource = new ObservableCollection<Track>(tracks);
