@@ -1,5 +1,6 @@
 ﻿using L006_DataGrid_and_TreeView.Model;
 using Microsoft.EntityFrameworkCore;
+using System.Collections.ObjectModel;
 using System.Text;
 using System.Windows;
 using System.Windows.Controls;
@@ -29,7 +30,10 @@ namespace L006_DataGrid_and_TreeView
         {
             using var db = new MusicContext();
 
-            myDataGrid.ItemsSource = db.Tracks.Include(t => t.Album).Take(10).ToList(); 
+            var collection = new ObservableCollection<Track>(db.Tracks.Include(t => t.Album).Take(10).ToList());
+            myDataGrid.ItemsSource = collection;
+
+            collection.Add(new Track() { Name = "Test" });
         }
     }
 }

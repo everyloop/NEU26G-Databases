@@ -7,11 +7,28 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
-        <DataGrid x:Name="myDataGrid" AutoGenerateColumns="False">
+        <DataGrid x:Name="myDataGrid" 
+                  AutoGenerateColumns="False"
+                  IsReadOnly="False"
+                  CanUserAddRows="False"
+                  CanUserDeleteRows="False"
+                  CanUserReorderColumns="False"
+                  CanUserResizeRows="False"
+                  CanUserResizeColumns="False"
+                  CanUserSortColumns="True"
+                  SelectionMode="Extended"
+                  SelectionUnit="CellOrRowHeader"
+                  RowHeaderWidth="20"
+                  HorizontalScrollBarVisibility="Visible"
+                  AlternationCount="2"
+                  RowBackground="White"
+                  AlternatingRowBackground="WhiteSmoke"
+                  GridLinesVisibility="None"
+        >
             <DataGrid.Columns>
-                <DataGridTextColumn Header="Track name" Width="*" Binding="{Binding Name}" />
-                <DataGridTextColumn Header="Album name" Width="2*" Binding="{Binding Album.Title}" />
-                <DataGridTextColumn Header="Length" Width="*" Binding="{Binding Milliseconds}" />
+                <DataGridTextColumn Header="Track name" Width="100" Binding="{Binding Name}" />
+                <DataGridTextColumn Header="Album name" Width="200" Binding="{Binding Album.Title}" />
+                <DataGridTextColumn Header="Length" Width="50" Binding="{Binding Milliseconds}" />
             </DataGrid.Columns>
         </DataGrid>
     </Grid>
