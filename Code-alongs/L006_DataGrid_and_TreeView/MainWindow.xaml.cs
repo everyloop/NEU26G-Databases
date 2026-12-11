@@ -12,28 +12,47 @@ using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
 
-namespace L006_DataGrid_and_TreeView
+namespace L006_DataGrid_and_TreeView;
+
+/// <summary>
+/// Interaction logic for MainWindow.xaml
+/// </summary>
+public partial class MainWindow : Window
 {
-    /// <summary>
-    /// Interaction logic for MainWindow.xaml
-    /// </summary>
-    public partial class MainWindow : Window
+    public MainWindow()
     {
-        public MainWindow()
-        {
-            InitializeComponent();
+        InitializeComponent();
 
-            Loaded += MainWindow_Loaded;
-        }
-
-        private void MainWindow_Loaded(object sender, RoutedEventArgs e)
-        {
-            using var db = new MusicContext();
-
-            var collection = new ObservableCollection<Track>(db.Tracks.Include(t => t.Album).Take(10).ToList());
-            myDataGrid.ItemsSource = collection;
-
-            collection.Add(new Track() { Name = "Test" });
-        }
+        Loaded += MainWindow_Loaded;
     }
+
+    private void MainWindow_Loaded(object sender, RoutedEventArgs e)
+    {
+        LoadArtists();
+        LoadTracks();
+    }
+
+    private void LoadArtists()
+    {
+        using var db = new MusicContext();
+
+        var artists = db.Artists.ToList();
+
+        myTreeView.ItemsSource = new ObservableCollection<Artist>(artists);
+
+        //myTreeView.DisplayMemberPath = "Name";
+    }
+
+    private void LoadTracks()
+    {
+        using var db = new MusicContext();
+
+        var tracks = db.Tracks
+            .Include(t => t.Album)
+            .Take(10)
+            .ToList();
+
+        myDataGrid.ItemsSource = new ObservableCollection<Track>(tracks);
+    }
+
 }
