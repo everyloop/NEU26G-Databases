@@ -29,7 +29,7 @@ public partial class MainWindow : Window
     private void MainWindow_Loaded(object sender, RoutedEventArgs e)
     {
         LoadArtists();
-        LoadTracks();
+        //LoadTracks();
     }
 
     private void LoadArtists()
@@ -38,7 +38,7 @@ public partial class MainWindow : Window
 
         var artists = db.Artists
             .Include(artist => artist.Albums)
-            .ThenInclude(album => album.Tracks)
+//            .ThenInclude(album => album.Tracks)
             .ToList();
 
         myTreeView.ItemsSource = new ObservableCollection<Artist>(artists);
@@ -46,16 +46,24 @@ public partial class MainWindow : Window
         //myTreeView.DisplayMemberPath = "Name";
     }
 
-    private void LoadTracks()
+    private void LoadTracks(Album album)
     {
         using var db = new MusicContext();
 
         var tracks = db.Tracks
-            .Take(10)
+            .Where(t => t.Album == album)
+            //.Take(10)
             .Include(t => t.Album)
             .ToList();
 
         myDataGrid.ItemsSource = new ObservableCollection<Track>(tracks);
     }
 
+    private void myTreeView_SelectedItemChanged(object sender, RoutedPropertyChangedEventArgs<object> e)
+    {
+        if (e.NewValue is Album album)
+        {
+            LoadTracks(album);
+        }
+    }
 }
