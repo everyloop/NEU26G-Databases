@@ -4,4 +4,5 @@
   <Project Path="Code-alongs/L003_EFcore_Intro/L003_EFcore_Intro.csproj" Id="111b235c-a07d-481c-aad3-ab3a22e700a2" />
   <Project Path="Code-alongs/L004_ScaffoldedMusic/L004_ScaffoldedMusic.csproj" Id="cfdd2306-22fc-497d-a683-24e41826fb11" />
   <Project Path="Code-alongs/L005_ModelConfiguration/L005_ModelConfiguration.csproj" Id="92f62a22-be6e-4da2-be07-2cf2caacd193" />
+  <Project Path="Code-alongs/L006_DataGrid_and_TreeView/L006_DataGrid_and_TreeView.csproj" Id="d4e3c856-fb9b-4535-9bac-63291ec9efb9" />
 </Solution>
