@@ -1,5 +1,7 @@
 ﻿using Microsoft.Data.SqlClient;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore.Diagnostics;
+using Microsoft.Extensions.Logging;
 using System;
 using System.Collections.Generic;
 using System.Text;
@@ -21,7 +23,33 @@ internal class TrackingDemoContext : DbContext
             TrustServerCertificate = true
         }.ToString();
 
-        optionsBuilder.UseSqlServer(connectionString);
+        optionsBuilder
+            .UseSqlServer(connectionString)
+            .LogTo(
+                MyLogger, 
+                new[] { DbLoggerCategory.Database.Name }, 
+                LogLevel.Information,
+                DbContextLoggerOptions.Level | DbContextLoggerOptions.LocalTime
+            );
+    }
+
+    private void MyLogger(string message)
+    {
+        var lines = message.Split('\n');
+
+        Console.WriteLine();
+
+        for (int i = 0; i < lines.Length; i++)
+        {
+            if (i == 0) Console.ForegroundColor = ConsoleColor.Blue;
+            if (i == 1) Console.ForegroundColor = ConsoleColor.DarkGray;
+            if (i == 2) Console.ForegroundColor = ConsoleColor.White;
+
+            Console.WriteLine(lines[i]);
+        }
+
+        Console.ResetColor();
+        Console.WriteLine();
     }
 }
 
