@@ -1,4 +1,5 @@
 ﻿using CompanyDemo.Infrastructure.Model;
+using CompanyDemo.Presentation.ViewModels;
 using System.Text;
 using System.Windows;
 using System.Windows.Controls;
@@ -21,14 +22,8 @@ namespace CompanyDemo.Presentation
         {
             InitializeComponent();
 
-            Loaded += MainWindow_Loaded;
-        }
+            DataContext = new MainWindowViewModel();
 
-        private void MainWindow_Loaded(object sender, RoutedEventArgs e)
-        {
-            using var db = new CompanyContext();
-
-            db.Orders.FirstOrDefault();
         }
     }
 }
