@@ -21,6 +21,7 @@ Här hittar du code-along projekt från lektioner, lektionsanteckningar, samt [�
 | [Dec 09][Dec9]  | Model Configuration. Relationer i EF Core. Loading Related Data. |
 | [Dec 11][Dec11] | DataGrid, TreeView.                                              |
 | [Dec 14][Dec14] | Simple Logging. Change Tracking.                                 |
+| [Dec 16][Dec16] | Applikation (CompanyDemo) med exempel på WPF, MVVM, och EFcore.  |
 
 [Nov16]: https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Nov16.md  
 [Nov18]: https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Nov18.md  
@@ -35,3 +36,4 @@ Här hittar du code-along projekt från lektioner, lektionsanteckningar, samt [�
 [Dec9]:  https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Dec9.md  
 [Dec11]: https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Dec11.md  
 [Dec14]: https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Dec14.md  
+[Dec16]: https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Dec16.md  
