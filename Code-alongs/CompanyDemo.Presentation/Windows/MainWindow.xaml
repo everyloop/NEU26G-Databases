@@ -8,16 +8,56 @@
         mc:Ignorable="d"
         d:DataContext="{d:DesignInstance Type=viewmodels:MainWindowViewModel, IsDesignTimeCreatable=True}"
         Title="MainWindow" Height="450" Width="800">
+
+    <Window.Resources>
+        <Style TargetType="{x:Type TextBlock}" x:Key="RightJustifiedTextCell">
+            <Setter Property="HorizontalAlignment" Value="Stretch" />
+            <Setter Property="TextAlignment" Value="Right" />
+        </Style>
+    </Window.Resources>
+    
     <Grid>
-        <DataGrid ItemsSource="{Binding Orders}" AutoGenerateColumns="False">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="50" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Orientation="Horizontal">
+            <ComboBox 
+                VerticalAlignment="Center"
+                Width="200"
+                Margin="10"
+                ItemsSource="{Binding Regions}"
+                SelectedItem="{Binding SelectedRegion}"
+            />
+
+            <Button 
+                Content="Show Details"
+                VerticalAlignment="Center"
+                Command="{Binding ShowOrderDetailsCommand}"
+            />
+        </StackPanel>
+        
+        <DataGrid 
+            Grid.Row="1"
+            ItemsSource="{Binding Orders}"
+            SelectedItem="{Binding SelectedOrder}"
+            AutoGenerateColumns="False"
+            IsReadOnly="True"
+            CanUserAddRows="False"
+            CanUserDeleteRows="False"
+            CanUserReorderColumns="False"
+            CanUserResizeColumns="False"
+            CanUserResizeRows="False"
+        >
             <DataGrid.Columns>
                 <DataGridTextColumn Header="Id" Binding="{Binding Id}" />
                 <DataGridTextColumn Header="Order date" Binding="{Binding OrderDate}" />
                 <DataGridTextColumn Header="Customer" Binding="{Binding CustomerName}" />
                 <DataGridTextColumn Header="City" Binding="{Binding City}" />
                 <DataGridTextColumn Header="Country" Binding="{Binding Country}" />
-                <DataGridTextColumn Header="Number of rows" Binding="{Binding NumberOfRows}" />
-                <DataGridTextColumn Header="Total amount" Binding="{Binding TotalAmount}" />
+                <DataGridTextColumn Header="Number of rows" Binding="{Binding NumberOfRows}" ElementStyle="{StaticResource RightJustifiedTextCell}"/>
+                <DataGridTextColumn Header="Total amount" Binding="{Binding TotalAmount}" ElementStyle="{StaticResource RightJustifiedTextCell}" />
             </DataGrid.Columns>
         </DataGrid>
     </Grid>

@@ -1,5 +1,6 @@
 ﻿using CompanyDemo.Infrastructure.Model;
 using CompanyDemo.Presentation.ViewModels;
+using CompanyDemo.Presentation.Windows;
 using System.Text;
 using System.Windows;
 using System.Windows.Controls;
@@ -22,8 +23,13 @@ namespace CompanyDemo.Presentation
         {
             InitializeComponent();
 
-            DataContext = new MainWindowViewModel();
+            DataContext = new MainWindowViewModel() { ShowOrderDetails = OpenOrderDetailWindow };
 
+        }
+
+        private void OpenOrderDetailWindow()
+        {
+            new OrderDetailsWindow().Show();
         }
     }
 }
