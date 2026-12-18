@@ -22,6 +22,7 @@ Här hittar du code-along projekt från lektioner, lektionsanteckningar, samt [�
 | [Dec 11][Dec11] | DataGrid, TreeView.                                              |
 | [Dec 14][Dec14] | Simple Logging. Change Tracking.                                 |
 | [Dec 16][Dec16] | Applikation (CompanyDemo) med exempel på WPF, MVVM, och EFcore.  |
+| [Dec 18][Dec18] | Översikt av olika databastekniker (RDBMS & NoSQL).               |
 
 [Nov16]: https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Nov16.md  
 [Nov18]: https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Nov18.md  
@@ -37,3 +38,4 @@ Här hittar du code-along projekt från lektioner, lektionsanteckningar, samt [�
 [Dec11]: https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Dec11.md  
 [Dec14]: https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Dec14.md  
 [Dec16]: https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Dec16.md  
+[Dec18]: https://github.com/everyloop/NEU26G-Databases/blob/master/Lecture-notes/Dec18.md  
