@@ -9,4 +9,5 @@
   <Project Path="Code-alongs/L005_ModelConfiguration/L005_ModelConfiguration.csproj" Id="92f62a22-be6e-4da2-be07-2cf2caacd193" />
   <Project Path="Code-alongs/L006_DataGrid_and_TreeView/L006_DataGrid_and_TreeView.csproj" Id="d4e3c856-fb9b-4535-9bac-63291ec9efb9" />
   <Project Path="Code-alongs/L007_Logging_and_Tracking/L007_Logging_and_Tracking.csproj" Id="d5101a52-4659-468a-881e-0f0869e43702" />
+  <Project Path="Code-alongs/L008_SQLite/L008_SQLite.csproj" Id="c2106fb2-e986-432b-9509-d2f16125575d" />
 </Solution>
